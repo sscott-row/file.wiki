@@ -1,7 +1,7 @@
 # SOW Class 15
 
 1. Prayer
-2. Meditation
+2. [[Meditation]]
 	1. practice
 	2. journal
 3. 7 Tools Article: Have a Practice
